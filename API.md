@@ -300,6 +300,17 @@
 >
 > `self.quality > 弱小` `self.quality = 4`
 
+### exists (Boolean)
+
+> **判断宠物是否存在**
+> 
+> `self(#3).exists` `self(利爪雏龙:1976).exists`
+
+### is (Boolean)
+
+> **判断宠物是否是指定宠物**
+> self(#3).is(利爪雏龙:1976)
+
 ## Type
 
 > 1 = 人型
