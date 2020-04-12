@@ -137,6 +137,60 @@ If the pets hp is lower than the opponents.
 **Return**: `bool`  
 **Examples**: `self.hp.high`
 
+### `id`
+The pets id.
+
+**Return**: `value`  
+**Examples**: `self.id`
+
+### `level`
+The pets level.
+
+**Return**: `value`  
+**Examples**: `self.level`
+
+### `level.max`
+If the pet is at max level (25).
+
+**Return**: `value`  
+**Examples**: `self.level.max`
+
+### `power`
+The pets power.
+
+**Return**: `value`  
+**Examples**: `self.power`
+
+### `quality`
+The pets quality.
+
+**Return**: `value`  
+**Examples**: `self.quality`
+
+### `type`
+The pets family.
+
+**Return**: `value`  
+**Examples**: `self.family`
+
+### `speed`
+The pets speed.
+
+**Return**: `value`  
+**Examples**: `self.speed`
+
+### `speed.fast`
+If the pets speed is higher than the opponents.
+
+**Return**: `bool`  
+**Examples**: `self.speed.fast`
+
+### `speed.slow`
+If the pets speed is lower than the opponents.
+
+**Return**: `bool`  
+**Examples**: `self.speed.slow`
+
 # Battle
 
 ### `weather`
