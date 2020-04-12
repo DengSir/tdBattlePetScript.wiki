@@ -1,5 +1,6 @@
 **English**
 - [[Writing Scripts]]
+- [[API]]
 
 **Chinese**
 - [[Writing Scripts|[CH] Writing Scripts]]
