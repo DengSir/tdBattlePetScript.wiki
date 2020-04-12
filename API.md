@@ -7,6 +7,13 @@ The ability must be available (ie on the ability bar and not on cooldown).
 **Selectors**: `Name`, `ID`, `Position`  
 **Examples**: `ability(Moonfire)`, `use(595)`, `ability(#3)`
 
+### `change`
+Switches out the current pet.  
+The pet to switch to must be alive and not the current pet.
+
+**Selectors**: `Name`, `ID`, `Position`, `next`
+**Examples**: `change(Chrominius)`, `change(1152)`, `change(#2)`, `change(next)`
+
 # Families
 `1` - Humanoid  
 `2` - Dragonkin  
