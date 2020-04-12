@@ -307,6 +307,13 @@ Logical AND.
 **Type**: `Binary`  
 **Examples**: `weather = Mudslide & self.level = 15`
 
+# Language
+
+### `--`
+Script comment.
+
+**Examples**: `-- Hello World!`
+
 # Families
 `1` - Humanoid  
 `2` - Dragonkin  
