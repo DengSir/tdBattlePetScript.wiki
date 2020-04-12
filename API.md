@@ -68,6 +68,14 @@ The number of turns remaining for this weather effect.
 **Return**: `value`  
 **Examples**: `weather(Moonlight).duration`
 
+# Battle
+
+### `round`
+The current round.
+
+**Return**: `value`  
+**Examples**: `round`
+
 # Operations
 
 ### `!`
