@@ -21,10 +21,16 @@ Attempts to catch the enemy pet.
 **Examples**: `catch`
 
 ### `quit`
-Surrenders the current battle.
+Forfeits the current battle.
 
 **Selectors**:  
 **Examples**: `quit`
+
+### `standby`
+Passes your current turn.
+
+**Selectors**:  
+**Examples**: `standby`
 
 # Families
 `1` - Humanoid  
