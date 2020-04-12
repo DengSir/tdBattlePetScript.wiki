@@ -11,7 +11,7 @@ The ability must be available (ie on the ability bar and not on cooldown).
 Switches out the current pet.  
 The pet to switch to must be alive and not the current pet.
 
-**Selectors**: `Name`, `ID`, `Position`, `next`
+**Selectors**: `Name`, `ID`, `Position`, `next`  
 **Examples**: `change(Chrominius)`, `change(1152)`, `change(#2)`, `change(next)`
 
 # Families
