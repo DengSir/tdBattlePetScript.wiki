@@ -1,0 +1,17 @@
+# Families
+`1` - Humanoid  
+`2` - Dragonkin  
+`3` - Flying  
+`4` - Undead  
+`5` - Critter  
+`6` - Magic  
+`7` - Elemental  
+`8` - Beast  
+`9` - Aquatic  
+`10` - Mechanical
+
+# Quality
+`1` - Poor
+`2` - Common
+`3` - Uncommon
+`4` - Rare
