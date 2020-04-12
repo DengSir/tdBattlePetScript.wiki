@@ -32,6 +32,13 @@ Passes your current turn.
 **Selectors**:  
 **Examples**: `standby`
 
+### `test`
+Prints a message to the chat windows.  
+This is useful why trying to debug a broken script.
+
+**Selectors**:  
+**Examples**: `test(Hello world!)`
+
 # Families
 `1` - Humanoid  
 `2` - Dragonkin  
