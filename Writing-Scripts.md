@@ -47,3 +47,12 @@ ability(Moonfire:595) [weather != Moonlight]
 ability(#1)
 ```
 Now, Moonfire will only be cast when the battle weather is not Moonlight. Even is Moonfire is available it will never be cast until the condition is true.
+
+## Multiline Conditions
+Sometimes, you may want to perform multiple actions with the same condition:
+```
+ability(Moonfire:595) [weather != Moonlight]
+ability(#2) [weather != Moonlight]
+standby [weather != Moonlight]
+ability(#1)
+```
