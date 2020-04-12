@@ -1,14 +1,14 @@
 # Actions
 
-## `ability` / `use`
+### `ability` / `use`
 Uses a pet ability.
 
-### Selectors
+**Selectors**
 - Name
 - ID
 - Position
 
-### Examples
+**Examples**
 - `ability(Moonfire)`
 - `use(595)`
 - `ability(#3)`
