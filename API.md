@@ -99,9 +99,6 @@ The remaining rounds of an active aura.
 **Return**: `value`  
 **Examples**: `self.aura(Dodge).duration`
 
-**Return**: `bool`  
-**Examples**: `self.aura(Dodge).exists`
-
 # Battle
 
 ### `weather`
