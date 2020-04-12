@@ -39,13 +39,19 @@ This is useful why trying to debug a broken script.
 **Selectors**:  
 **Examples**: `test(Hello world!)`
 
-# Targets
+# Pets
 
 ### `self` / `ally`
 One of your current pets.
 
 **Selectors**: `Name`, `ID`, `Position` (defaults to current pet if not given)   
 **Examples**: `self`, `ally(Chrominius)`, `self(1152)`, `ally(#2)`
+
+### `enemy`
+One of the enemy pets.
+
+**Selectors**: `Name`, `ID`, `Position` (defaults to current pet if not given)   
+**Examples**: `enemy`, `enemy(Chrominius)`, `enemy(1152)`, `enemy(#2)`
 
 
 # Families
