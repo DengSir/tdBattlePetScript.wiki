@@ -53,7 +53,7 @@ One of the enemy pets.
 **Selectors**: `Name`, `ID`, `Position` (defaults to current pet if not given)   
 **Examples**: `enemy`, `enemy(Chrominius)`, `enemy(1152)`, `enemy(#2)`
 
-# Weather
+# Battle
 
 ### `weather`
 If a weather effect is currently active.
@@ -67,8 +67,6 @@ The number of turns remaining for this weather effect.
 
 **Return**: `value`  
 **Examples**: `weather(Moonlight).duration`
-
-# Battle
 
 ### `round`
 The current round.
