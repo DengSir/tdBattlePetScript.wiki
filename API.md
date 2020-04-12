@@ -39,7 +39,7 @@ This is useful why trying to debug a broken script.
 **Selectors**:  
 **Examples**: `test(Hello world!)`
 
-# Pets
+# Targets
 
 ### `self` / `ally`
 One of your current pets.
@@ -52,6 +52,38 @@ One of the enemy pets.
 
 **Selectors**: `Name`, `ID`, `Position` (defaults to current pet if not given)   
 **Examples**: `enemy`, `enemy(Chrominius)`, `enemy(1152)`, `enemy(#2)`
+
+# Abilities
+
+### `ability.usable`
+If an ability is usable (ie not on cooldown).
+
+**Return**: `bool`  
+**Examples**: `ability(Moonfire).usable`
+
+### `ability.duration`
+The remaining cooldown for an ability.
+
+**Return**: `value`  
+**Examples**: `ability(Moonfire).duration`
+
+### `ability.strong`
+If the ability is strong against the current enemy pet.
+
+**Return**: `bool`  
+**Examples**: `ability(Moonfire).strong`
+
+### `ability.weak`
+If the ability is weak against the current enemy pet.
+
+**Return**: `bool`  
+**Examples**: `ability(Moonfire).weak`
+
+### `ability.type`
+The type of an ability.
+
+**Return**: `value`  
+**Examples**: `ability(Moonfire).type`
 
 # Battle
 
