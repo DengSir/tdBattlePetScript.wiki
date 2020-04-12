@@ -62,16 +62,40 @@ Negation
 **Examples**: `!enemy.hp.full`
 
 ### `=`
-Equality comparison
+Equality
 
 **Type**: `Binary`  
-**Examples**: `self.level = 25`
+**Examples**: `self.level = 15`
 
 ### `!=`
-Inequality comparison
+Inequality
 
 **Type**: `Binary`  
-**Examples**: `self.level != 25`
+**Examples**: `self.level != 15`
+
+### `>`
+Greater than
+
+**Type**: `Binary`  
+**Examples**: `self.level > 15`
+
+### `>=`
+Greater than or equal to
+
+**Type**: `Binary`  
+**Examples**: `self.level >= 15`
+
+### `<`
+Less than
+
+**Type**: `Binary`  
+**Examples**: `self.level < 15`
+
+### `<=`
+Less than or equal to
+
+**Type**: `Binary`  
+**Examples**: `self.level <= 15`
 
 # Families
 `1` - Humanoid  
