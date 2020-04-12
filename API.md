@@ -191,6 +191,39 @@ If the pets speed is lower than the opponents.
 **Return**: `bool`  
 **Examples**: `self.speed.slow`
 
+# Status
+
+### `active`
+If the pet is currently active.
+
+**Return**: `bool`  
+**Examples**: `self.active`
+
+### `dead`
+If the pet is currently dead.
+
+**Return**: `bool`  
+**Examples**: `self.dead`
+
+### `exists`
+If the pet exists in the battle.
+
+**Return**: `bool`  
+**Examples**: `self.exists`
+
+### `is`
+If the pet matches a selector.
+
+**Return**: `bool`  
+**Selectors**: `Name`, `ID`, `Position`
+**Examples**: `self.is(Chrominius)`, `self.is(1152)`, `self.is(#2)`
+
+### `played`
+If the pet has been played.
+
+**Return**: `bool`  
+**Examples**: `self.played`
+
 # Battle
 
 ### `weather`
