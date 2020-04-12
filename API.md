@@ -67,6 +67,12 @@ Equality comparison
 **Type**: `Binary`  
 **Examples**: `self.level = 25`
 
+### `!=`
+Inequality comparison
+
+**Type**: `Binary`  
+**Examples**: `self.level != 25`
+
 # Families
 `1` - Humanoid  
 `2` - Dragonkin  
