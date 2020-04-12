@@ -97,6 +97,18 @@ Less than or equal to
 **Type**: `Binary`  
 **Examples**: `self.level <= 15`
 
+### `~`
+Contains
+
+**Type**: `Binary`  
+**Examples**: `weather ~ Mudslide, Scorched Earth, Blizzard`
+
+### `!~`
+Does not contain
+
+**Type**: `Binary`  
+**Examples**: `weather !~ Mudslide, Scorched Earth, Blizzard`
+
 # Families
 `1` - Humanoid  
 `2` - Dragonkin  
