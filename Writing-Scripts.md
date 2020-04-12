@@ -32,3 +32,18 @@ ability(Moonfire:595)
 ability(#1)
 ```
 You might want to do this if you plan to share your scripts. The action `ability(Moonfire)` will not work for other game language clients as it will be called something different in those clients! Using the ID is a safer option however it might make it harder to make edits. We recommend using both the name and ID as this is guaranteed to work in any game client, and makes it clear what ability is actually being used.
+
+# Conditions
+The most powerful part of the addon is the condition system. This allows you to perform actions based on if a certain condition is met. There are 2 methods of writing conditions.
+
+## Simple Conditions
+Simple conditions apply to one action, and can be used with the following syntax:
+```
+action [condition]
+```
+Lets implement a simple condition into our script:
+```
+ability(Moonfire:595) [weather != Moonlight]
+ability(#1)
+```
+Now, Moonfire will only be cast when the battle weather is not Moonlight. Even is Moonfire is available it will never be cast until the condition is true.
