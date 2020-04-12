@@ -53,6 +53,12 @@ One of the enemy pets.
 **Selectors**: `Name`, `ID`, `Position` (defaults to current pet if not given)   
 **Examples**: `enemy`, `enemy(Chrominius)`, `enemy(1152)`, `enemy(#2)`
 
+# Operations
+
+### `!`
+
+**Type**: `Unary`
+**Examples**: `!enemy.hp.full`
 
 # Families
 `1` - Humanoid  
