@@ -1,7 +1,8 @@
 # Actions
 
 ### `ability` / `use`
-Uses a pet ability.
+Uses a pet ability.  
+The ability must be available (ie on the ability bar and not on cooldown).
 
 **Selectors**
 - Name
