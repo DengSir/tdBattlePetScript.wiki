@@ -248,58 +248,64 @@ The current round.
 # Operations
 
 ### `!`
-Negation
+Negation.
 
 **Type**: `Unary`  
 **Examples**: `!enemy.hp.full`
 
 ### `=`
-Equality
+Equality.
 
 **Type**: `Binary`  
 **Examples**: `self.level = 15`
 
 ### `!=`
-Inequality
+Inequality.
 
 **Type**: `Binary`  
 **Examples**: `self.level != 15`
 
 ### `>`
-Greater than
+Greater than.
 
 **Type**: `Binary`  
 **Examples**: `self.level > 15`
 
 ### `>=`
-Greater than or equal to
+Greater than or equal to.
 
 **Type**: `Binary`  
 **Examples**: `self.level >= 15`
 
 ### `<`
-Less than
+Less than.
 
 **Type**: `Binary`  
 **Examples**: `self.level < 15`
 
 ### `<=`
-Less than or equal to
+Less than or equal to.
 
 **Type**: `Binary`  
 **Examples**: `self.level <= 15`
 
 ### `~`
-Contains
+Contains.
 
 **Type**: `Binary`  
 **Examples**: `weather ~ Mudslide, Scorched Earth, Blizzard`
 
 ### `!~`
-Does not contain
+Does not contain.
 
 **Type**: `Binary`  
 **Examples**: `weather !~ Mudslide, Scorched Earth, Blizzard`
+
+### `&`
+Logical AND.
+
+**Type**: `Binary`  
+**Examples**: `weather = Mudslide & self.level = 15`
 
 # Families
 `1` - Humanoid  
