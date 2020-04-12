@@ -56,8 +56,10 @@ One of the enemy pets.
 # Operations
 
 ### `!`
+Negates a bool
 
-**Type**: `Unary`
+**Type**: `Unary`  
+**Return**: `bool`  
 **Examples**: `!enemy.hp.full`
 
 # Families
