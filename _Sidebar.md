@@ -1,7 +1,7 @@
 **English**
-- Writing Scripts
+- [[Writing Scripts]]
 
 **Chinese**
-- API
-- Script Selector
-- Writing Scripts
+- [[API|[CH] API]]
+- [[Script Selector|[CH] Script Selector]]
+- [[Writing Scripts|[CH] Writing Scripts]]
