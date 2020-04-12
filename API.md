@@ -39,6 +39,15 @@ This is useful why trying to debug a broken script.
 **Selectors**:  
 **Examples**: `test(Hello world!)`
 
+# Targets
+
+### `self` / `ally`
+One of your current pets.
+
+**Selectors**: `Name`, `ID`, `Position` (defaults to current pet if not given)   
+**Examples**: `self`, `ally(Chrominius)`, `self(1152)`, `ally(#2)`
+
+
 # Families
 `1` - Humanoid  
 `2` - Dragonkin  
