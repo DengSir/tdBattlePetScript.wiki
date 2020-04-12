@@ -4,8 +4,8 @@
 Uses a pet ability.  
 The ability must be available (ie on the ability bar and not on cooldown).
 
-**Selectors**: `Name` `ID` `Position`  
-**Examples**: `ability(Moonfire)` `use(595)` `ability(#3)`
+**Selectors**: `Name`, `ID`, `Position`  
+**Examples**: `ability(Moonfire)`, `use(595)`, `ability(#3)`
 
 # Families
 `1` - Humanoid  
