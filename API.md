@@ -63,7 +63,7 @@ If a weather effect is currently active.
 **Examples**: `weather(Moonlight)`, `weather(#596)`
 
 ### `weather.duration`
-The number of turns remaining for this weather effect.
+The number of turns remaining for a weather effect.
 
 **Return**: `value`  
 **Examples**: `weather(Moonlight).duration`
