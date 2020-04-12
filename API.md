@@ -11,7 +11,7 @@
 `10` - Mechanical
 
 # Quality
-`1` - Poor
-`2` - Common
-`3` - Uncommon
+`1` - Poor  
+`2` - Common  
+`3` - Uncommon  
 `4` - Rare
