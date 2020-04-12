@@ -21,10 +21,10 @@ Now the script contains 2 actions, the first one will be attempted first. If thi
 Some actions require selectors. These give more information to the action so it can make a choice correctly. In the above script, the actions are both `ability` with one having a name selector "Moonfire" and the other having a position selector "#1". If you were just to write `ability` in a script, it would know to use an ability, but not which one! An example of an action that does not require a selector is `catch` which attempts to catch the enemy pet.
 
 List of selectors:
-`Name` - Name of an ability, pet, aura or weather
-`ID` - ID of an ability, pet, aura or weather
-`Position` - Position of an ability or pet
-`next` - Used by `change` to change to the next pet in the lineup
+- `Name` - Name of an ability, pet, aura or weather
+- `ID` - ID of an ability, pet, aura or weather
+- `Position` - Position of an ability or pet
+- `next` - Used by `change` to change to the next pet in the lineup
 
 While one selector is enough, combining them is possible using a colon (`:`):
 ```
