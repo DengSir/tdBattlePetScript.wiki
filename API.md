@@ -85,6 +85,23 @@ The type of an ability.
 **Return**: `value`  
 **Examples**: `self.ability(Moonfire).type`
 
+# Auras
+
+### `aura.exists`
+If an aura is currently active.
+
+**Return**: `bool`  
+**Examples**: `self.aura(Dodge).exists`
+
+### `aura.duration`
+The remaining rounds of an active aura.
+
+**Return**: `value`  
+**Examples**: `self.aura(Dodge).duration`
+
+**Return**: `bool`  
+**Examples**: `self.aura(Dodge).exists`
+
 # Battle
 
 ### `weather`
