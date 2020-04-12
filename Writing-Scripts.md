@@ -15,7 +15,7 @@ Lets improve the script:
 ability(Moonfire)
 ability(#1)
 ```
-Now the script contains 2 actions, the first one will be attempted first. If this fails, the script moves on to the next line. In English, the above is "Use Moonfire if possible, else use the ability in the first slot".
+Now the script contains 2 actions, the first one will be attempted first. If this fails, the script moves on to the next line. In English, the above is "Use Moonfire if possible, else use the ability in the first slot". The first ability for most pets is usually one that can always be used, so having the line `ability(#1)` as the last line in a script can be really helpful!
 
 # Selectors
 Some actions require selectors. These give more information to the action so it can make a choice correctly. In the above script, the actions are both `ability` with one having a name selector "Moonfire" and the other having a position selector "#1". If you were just to write `ability` in a script, it would know to use an ability, but not which one! An example of an action that does not require a selector is `catch` which attempts to catch the enemy pet.
