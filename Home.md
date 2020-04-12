@@ -1,22 +1,9 @@
-
-***
 Welcome to the tdBattlePetScript wiki!
 
-### 插件
+## Documentation
+This wiki is in both English and Chinese.  
+Please use the sidebar for navigation.
 
-[https://github.com/DengSir/tdBattlePetScript]
-
-### 写脚本教程
-
-1. [Chinese](https://github.com/DengSir/tdBattlePetScript/wiki/Write-script)
-2. [English](https://github.com/DengSir/tdBattlePetScript/wiki/Write-script-English)
-
-### API 文档
-
-[API](https://github.com/DengSir/tdBattlePetScript/wiki/API)
-
-### 脚本选择器
-
-[Script Selector](https://github.com/DengSir/tdBattlePetScript/wiki/Script-selector)
-
-***
+## Credits
+- [Dengsir](https://github.com/DengSir)
+- [axc450](https://github.com/axc450)
