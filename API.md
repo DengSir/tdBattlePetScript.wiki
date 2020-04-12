@@ -14,6 +14,18 @@ The pet to switch to must be alive and not the current pet.
 **Selectors**: `Name`, `ID`, `Position`, `next`  
 **Examples**: `change(Chrominius)`, `change(1152)`, `change(#2)`, `change(next)`
 
+### `catch`
+Attempts to catch the enemy pet.
+
+**Selectors**:  
+**Examples**: `catch`
+
+### `quit`
+Surrenders the current battle.
+
+**Selectors**:  
+**Examples**: `quit`
+
 # Families
 `1` - Humanoid  
 `2` - Dragonkin  
