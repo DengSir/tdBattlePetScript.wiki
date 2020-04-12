@@ -33,7 +33,7 @@ Passes your current turn.
 **Examples**: `standby`
 
 ### `test`
-Prints a message to the chat windows.  
+Prints a message to the chat window.  
 This is useful why trying to debug a broken script.
 
 **Selectors**:  
