@@ -56,11 +56,16 @@ One of the enemy pets.
 # Operations
 
 ### `!`
-Negates a bool
+Negation
 
 **Type**: `Unary`  
-**Return**: `bool`  
 **Examples**: `!enemy.hp.full`
+
+### `=`
+Equality comparison
+
+**Type**: `Binary`  
+**Examples**: `self.level = 25`
 
 # Families
 `1` - Humanoid  
