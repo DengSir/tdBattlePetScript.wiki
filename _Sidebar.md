@@ -1,7 +1,7 @@
-### English
+**English**
 - Writing Scripts
 
-### Chinese
+**Chinese**
 - API
 - Script Selector
 - Writing Scripts
