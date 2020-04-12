@@ -99,6 +99,44 @@ The remaining rounds of an active aura.
 **Return**: `value`  
 **Examples**: `self.aura(Dodge).duration`
 
+# Pets
+
+### `hp`
+A pets current HP.
+
+**Return**: `value`  
+**Examples**: `self.hp`
+
+### `hpp`
+A pets current HP (for use in comparisons).
+
+**Return**: `value`  
+**Examples**: `self.hpp`
+
+### `hp.full`
+If a pet has full hp.
+
+**Return**: `bool`  
+**Examples**: `self.hp.full`
+
+### `hp.can_explode`
+If the damage from a pet self-destructing would kill the opponent.
+
+**Return**: `bool`  
+**Examples**: `self.hp.can_explode`
+
+### `hp.high`
+If the pets hp is higher than the opponents.
+
+**Return**: `bool`  
+**Examples**: `self.hp.high`
+
+### `hp.low`
+If the pets hp is lower than the opponents.
+
+**Return**: `bool`  
+**Examples**: `self.hp.high`
+
 # Battle
 
 ### `weather`
