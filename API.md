@@ -59,31 +59,31 @@ One of the enemy pets.
 If an ability is usable (ie not on cooldown).
 
 **Return**: `bool`  
-**Examples**: `ability(Moonfire).usable`
+**Examples**: `self.ability(Moonfire).usable`
 
 ### `ability.duration`
 The remaining cooldown for an ability.
 
 **Return**: `value`  
-**Examples**: `ability(Moonfire).duration`
+**Examples**: `self.ability(Moonfire).duration`
 
 ### `ability.strong`
 If the ability is strong against the current enemy pet.
 
 **Return**: `bool`  
-**Examples**: `ability(Moonfire).strong`
+**Examples**: `self.ability(Moonfire).strong`
 
 ### `ability.weak`
 If the ability is weak against the current enemy pet.
 
 **Return**: `bool`  
-**Examples**: `ability(Moonfire).weak`
+**Examples**: `self.ability(Moonfire).weak`
 
 ### `ability.type`
 The type of an ability.
 
 **Return**: `value`  
-**Examples**: `ability(Moonfire).type`
+**Examples**: `self.ability(Moonfire).type`
 
 # Battle
 
