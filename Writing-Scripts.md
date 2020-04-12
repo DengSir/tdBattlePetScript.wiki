@@ -11,3 +11,24 @@ ability(Moonfire)
 This script will select and use the ability "Moonfire" every time. If the ability cannot be used (eg its on cooldown) then the line will be skipped. As there are no other lines, we have reached the end of the script and therefore nothing else will happen - you will have to manually choose an ability to use!
 
 Lets improve the script:
+```
+ability(Moonfire)
+ability(#1)
+```
+Now the script contains 2 actions, the first one will be attempted first. If this fails, the script moves on to the next line. In English, the above is "Use Moonfire if possible, else use the ability in the first slot".
+
+# Selectors
+Some actions require selectors. These give more information to the action so it can make a choice correctly. In the above script, the actions are both `ability` with one having a name selector "Moonfire" and the other having a position selector "#1". If you were just to write `ability` in a script, it would know to use an ability, but not which one! An example of an action that does not require a selector is `catch` which attempts to catch the enemy pet.
+
+List of selectors:
+`Name` - Name of an ability, pet, aura or weather
+`ID` - ID of an ability, pet, aura or weather
+`Position` - Position of an ability or pet
+`next` - Used by `change` to change to the next pet in the lineup
+
+While one selector is enough, combining them is possible using a colon (`:`):
+```
+ability(Moonfire:595)
+ability(#1)
+```
+You might want to do this if you plan to share your scripts. The action `ability(Moonfire)` will not work for other game language clients as it will be called something different in those clients! Using the ID is a safer option however it might make it harder to make edits. We recommend using both the name and ID as this is guaranteed to work in any game client, and makes it clear what ability is actually being used.
