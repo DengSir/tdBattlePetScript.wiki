@@ -215,7 +215,7 @@ If the pet exists in the battle.
 If the pet matches a selector.
 
 **Return**: `bool`  
-**Selectors**: `Name`, `ID`, `Position`
+**Selectors**: `Name`, `ID`, `Position`  
 **Examples**: `self.is(Chrominius)`, `self.is(1152)`, `self.is(#2)`
 
 ### `played`
