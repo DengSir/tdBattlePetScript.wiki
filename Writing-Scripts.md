@@ -56,3 +56,13 @@ ability(#2) [weather != Moonlight]
 standby [weather != Moonlight]
 ability(#1)
 ```
+To make this easier to read and to avoid the duplication of the condition, you can rewrite the above into a multiline condition:
+```
+if [weather != Moonlight]
+    ability(Moonfire:595)
+    ability(#2)
+    standby
+endif
+ability(#1)
+```
+Now the condition is checked once, and the inside block is executed only if the condition is true, else it skips straight to the `endif` and continues from there. The tabbing is not required but improves the readability of the script.
