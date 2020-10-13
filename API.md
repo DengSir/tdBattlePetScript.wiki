@@ -171,7 +171,7 @@ The pets quality.
 The pets family.
 
 **Return**: `value`  
-**Examples**: `self.family`
+**Examples**: `self.type`
 
 ### `speed`
 The pets speed.
